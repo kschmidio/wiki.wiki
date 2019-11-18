@@ -1,3 +1,2 @@
 # TOC
-* [[Overview]]
 * [[Documentation Tools]]
